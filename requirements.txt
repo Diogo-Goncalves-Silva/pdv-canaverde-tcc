@@ -1,0 +1,4 @@
+# Dependências opcionais (o sistema roda sem elas, com recursos reduzidos)
+Pillow>=10.0        # exibir a logo e o QR Code Pix
+openpyxl>=3.1       # planilha de vendas em Excel .xlsx formatado
+pywin32>=306; sys_platform == "win32"   # imprimir a notinha no Windows

@@ -1,0 +1,16 @@
+# Banco de dados local e backups
+*.db
+backups/
+
+# Cupons gerados
+cupons/
+
+# QR Code Pix pessoal
+qrplus-pix.jpg
+
+# Python
+__pycache__/
+*.pyc
+
+# Planilhas geradas
+planilhas/
